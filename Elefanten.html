@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Elefanten</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link href="elefanten.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Titelbild -->
+    <header class="titelbild">
+        <div class="titel-box">
+            <h1>Elefanten</h1>
+        </div>
+        <p class="titel-text">Die größten Landtiere der Erde: klug, gesellig und bedroht.</p>
+    </header>
+
+    <!-- Link-Leiste -->
+    <nav class="navbar sticky-top link-leiste">
+        <div class="container">
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="#koerper">Körper</a></li>
+                <li class="nav-item"><a class="nav-link" href="#herde">Herde</a></li>
+                <li class="nav-item"><a class="nav-link" href="#nahrung">Nahrung</a></li>
+                <li class="nav-item"><a class="nav-link" href="#arten">Arten</a></li>
+                <li class="nav-item"><a class="nav-link" href="#entwicklung">Entwicklung</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container inhalt">
+
+        <!-- Steckbrief: Text und Foto abwechselnd -->
+        <div class="bereich">
+
+            <section id="koerper" class="row g-0 abschnitt">
+                <div class="col-md-6 order-md-2 abschnitt-foto">
+                    <img src="bilder/koerper.jpg" alt="Ein Savannenelefant mit großen Ohren und Stoßzähnen">
+                </div>
+                <div class="col-md-6 abschnitt-text">
+                    <h2>Körper und Rüssel</h2>
+                    <p>Ein Savannenelefant wird über 3 Meter hoch und bis zu 6 Tonnen schwer. Kein Tier an Land ist größer.</p>
+                    <ul>
+                        <li>Der Rüssel ist Nase und Oberlippe zugleich. Er hat rund 40.000 Muskeln und kann riechen, greifen, trinken und trompeten.</li>
+                        <li>Die Stoßzähne sind lange Schneidezähne aus Elfenbein.</li>
+                        <li>Mit den großen Ohren kühlen Elefanten ihren Körper.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="herde" class="row g-0 abschnitt">
+                <div class="col-md-6 abschnitt-foto">
+                    <img src="bilder/herde.jpg" alt="Eine Elefantenherde mit Jungtieren läuft über eine Lichtung">
+                </div>
+                <div class="col-md-6 abschnitt-text">
+                    <h2>Leben in der Herde</h2>
+                    <p>Elefantenkühe und ihre Jungen leben zusammen in einer Herde. Die älteste und erfahrenste Kuh führt sie an. Sie heißt Leitkuh.</p>
+                    <ul>
+                        <li>Junge Bullen verlassen die Herde mit etwa 12 bis 15 Jahren.</li>
+                        <li>Die Tragzeit dauert rund 22 Monate, länger als bei jedem anderen Landtier.</li>
+                        <li>Elefanten rufen sich mit sehr tiefen Tönen, die über Kilometer reichen.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="nahrung" class="row g-0 abschnitt">
+                <div class="col-md-6 order-md-2 abschnitt-foto">
+                    <img src="bilder/nahrung.jpg" alt="Ein Elefant frisst an einem Busch, daneben steht ein Kalb">
+                </div>
+                <div class="col-md-6 abschnitt-text">
+                    <h2>Nahrung</h2>
+                    <p>Elefanten fressen nur Pflanzen: Gras, Blätter, Rinde und Früchte. Damit sind sie fast den ganzen Tag beschäftigt.</p>
+                    <ul>
+                        <li>Ein erwachsener Elefant frisst bis zu 150 Kilogramm am Tag.</li>
+                        <li>Dazu trinkt er oft mehr als 100 Liter Wasser.</li>
+                        <li>Mit ihrem Dung verteilen Elefanten Samen. So wachsen neue Bäume.</li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Die drei Arten -->
+        <section id="arten" class="bereich">
+            <div class="bereich-kopf">
+                <h2>Die drei Arten</h2>
+                <p>Heute leben noch drei Elefantenarten: zwei in Afrika und eine in Asien.</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="bilder/savannenelefant.jpg" class="card-img-top" alt="Savannenelefanten im hohen Gras">
+                        <div class="card-body">
+                            <h3 class="card-title">Afrikanischer Savannenelefant</h3>
+                            <p class="latein">Loxodonta africana</p>
+                            <p class="card-text">Die größte Art, mit sehr großen Ohren. Lebt in den Savannen südlich der Sahara.</p>
+                            <span class="badge text-bg-warning">stark gefährdet</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="bilder/waldelefant.jpg" class="card-img-top" alt="Waldelefant mit Kalb im Wasser">
+                        <div class="card-body">
+                            <h3 class="card-title">Afrikanischer Waldelefant</h3>
+                            <p class="latein">Loxodonta cyclotis</p>
+                            <p class="card-text">Kleiner, mit runden Ohren und geraden Stoßzähnen. Lebt im Regenwald von West- und Zentralafrika.</p>
+                            <span class="badge text-bg-danger">vom Aussterben bedroht</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="bilder/asiatischer-elefant.jpg" class="card-img-top" alt="Asiatischer Elefant mit kleinen Ohren">
+                        <div class="card-body">
+                            <h3 class="card-title">Asiatischer Elefant</h3>
+                            <p class="latein">Elephas maximus</p>
+                            <p class="card-text">Kleine Ohren und zwei Höcker auf der Stirn. Lebt in Süd- und Südostasien.</p>
+                            <span class="badge text-bg-warning">stark gefährdet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-0 abschnitt einzeln">
+                <div class="col-md-6 abschnitt-foto">
+                    <img src="bilder/vergleich.jpg" alt="Asiatische Elefanten im Grasland von Kaziranga in Indien">
+                </div>
+                <div class="col-md-6 abschnitt-text">
+                    <h2>Afrika oder Asien?</h2>
+                    <p>So erkennst du den Unterschied:</p>
+                    <ul>
+                        <li><strong>Ohren:</strong> in Afrika riesig, in Asien deutlich kleiner (wie auf dem Foto).</li>
+                        <li><strong>Kopf:</strong> der Asiatische Elefant hat zwei Höcker auf der Stirn.</li>
+                        <li><strong>Rücken:</strong> in Afrika eingesenkt wie ein Sattel, in Asien rund gewölbt.</li>
+                        <li><strong>Rüsselspitze:</strong> in Afrika zwei „Finger“, in Asien nur einer.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Zeitstrahl -->
+        <section id="entwicklung" class="bereich">
+            <div class="bereich-kopf">
+                <h2>Entwicklung der Elefanten</h2>
+                <p>Von heute zurück bis damals.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <ul class="zeitstrahl">
+                        <li class="ende">
+                            <h3>Heute</h3>
+                            <p>In Afrika leben noch etwa 415.000 Elefanten, in Asien nur rund 40.000 bis 50.000. Alle drei Arten stehen auf der Roten Liste.</p>
+                        </li>
+                        <li>
+                            <h3>Probleme</h3>
+                            <p>Felder, Straßen und Siedlungen nehmen den Elefanten den Platz weg. Fressen sie die Ernte, gibt es Streit mit den Menschen. Und Wilderer töten noch immer Elefanten für Elfenbein.</p>
+                        </li>
+                        <li>
+                            <h3>Entwicklung der Population</h3>
+                            <p>Um 1900 lebten in Afrika noch mehrere Millionen Elefanten. In nur zehn Jahren, von 1979 bis 1989, ging die Zahl um mehr als die Hälfte zurück.</p>
+                        </li>
+                        <li>
+                            <h3>Schutz</h3>
+                            <p>Seit 1990 ist der weltweite Handel mit Elfenbein verboten. Schutzgebiete und Ranger helfen. In manchen Ländern im Süden Afrikas werden es wieder mehr Elefanten.</p>
+                        </li>
+                        <li class="punkte">
+                            <h3>Jagd</h3>
+                            <p>Im 19. und 20. Jahrhundert wurden Elefanten massenhaft gejagt. Aus Elfenbein machte man Klaviertasten, Billardkugeln und Schmuck.</p>
+                        </li>
+                        <li class="ende">
+                            <h3>Damals</h3>
+                            <p>Die ersten Rüsseltiere lebten vor rund 60 Millionen Jahren in Afrika. Später gab es über 160 Arten, darunter das Mammut. Die letzten Mammuts starben vor etwa 4.000 Jahren aus.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="zahlen-kasten">
+                        <h3>Elefanten in Afrika</h3>
+
+                        <div class="zahl-zeile"><strong>1979</strong><span>etwa 1.300.000</span></div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 100%;"></div>
+                        </div>
+
+                        <div class="zahl-zeile"><strong>1989</strong><span>etwa 600.000</span></div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 46%;"></div>
+                        </div>
+
+                        <div class="zahl-zeile"><strong>2016</strong><span>etwa 415.000</span></div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 32%;"></div>
+                        </div>
+
+                        <p class="zahlen-hinweis">Geschätzte Zahlen für beide afrikanischen Arten zusammen. Für die Zeit um 1900 gibt es nur grobe Schätzungen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Fußzeile mit Quellen -->
+    <footer class="fusszeile">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h4>Quellen</h4>
+                    <ul>
+                        <li>Rote Liste der IUCN (2021)</li>
+                        <li>African Elephant Status Report der IUCN (2016)</li>
+                        <li>WWF</li>
+                    </ul>
+                </div>
+                <div class="col-md-8">
+                    <h4>Bildquellen (Wikimedia Commons)</h4>
+                    <ul>
+                        <li>Titelbild: <a href="https://commons.wikimedia.org/wiki/File:Amboseli_National_Park,_Home_of_The_African_Elephant_(51209270682).jpg">Ray in Manila</a>, CC BY 2.0</li>
+                        <li>Körper: <a href="https://commons.wikimedia.org/wiki/File:African_Elephant_(Loxodonta_africana)_male_(17289351322).jpg">Bernard Dupont</a>, CC BY-SA 2.0</li>
+                        <li>Herde: <a href="https://commons.wikimedia.org/wiki/File:Herd_Bush_Elephants_Lupande_Zambia_Jul23_A7C_06143.jpg">Timothy A. Gonsalves</a>, CC BY-SA 4.0</li>
+                        <li>Nahrung: <a href="https://commons.wikimedia.org/wiki/File:African_Elephant_and_Calf_(7513383356).jpg">shankar s.</a>, CC BY 2.0</li>
+                        <li>Savannenelefant: <a href="https://commons.wikimedia.org/wiki/File:African_Bush_Elephants,_Maasai_Mara_(30502862557).jpg">Ray in Manila</a>, CC BY 2.0</li>
+                        <li>Waldelefant: <a href="https://commons.wikimedia.org/wiki/File:Loxodontacyclotis.jpg">Thomas Breuer</a>, CC BY 2.5</li>
+                        <li>Asiatischer Elefant: <a href="https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg">Yathin S Krishnappa</a>, CC BY-SA 3.0</li>
+                        <li>Afrika oder Asien: <a href="https://commons.wikimedia.org/wiki/File:Herd_of_wild_Asian_elephants_in_the_grasslands_of_Kaziranga.jpg">Thapalens</a>, CC BY-SA 4.0</li>
+                    </ul>
+                    <p class="mt-2 mb-0">Die Fotos wurden verkleinert und zugeschnitten.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
